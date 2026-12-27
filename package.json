@@ -1,0 +1,29 @@
+{
+  "name": "dsh-keep-awake",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Keeps the host computer from idle sleeping while any DSH agent is working.",
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "keep-awake.ps1",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
