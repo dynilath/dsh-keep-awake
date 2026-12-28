@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Keep computer awake",
-    "description": "Prevents the computer running DSH from going to sleep while any agent is working. The display may still turn off, and normal sleep resumes after the last running agent stops or the plugin is disabled. Works automatically once enabled; manual sleep and closing the lid are not blocked. Only running agents count (approval waits included); background jobs and persistent terminals do not."
+    "description": "Prevents the computer running DSH from going to sleep while any agent or background job is working. The display stays on during that time, which Windows Modern Standby needs to avoid suspending work. Five minutes after the last agent and job stop, or immediately when the plugin is disabled, normal sleep resumes. Manual sleep and closing the lid are not blocked; persistent terminals alone are not counted."
   }
 }
